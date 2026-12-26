@@ -21,6 +21,8 @@ jobs:
         with:
           channel: 'stable'
       - run: flutter pub get
+      - name: Patch flutter_inappwebview ProGuard
+        run: find ~/.pub-cache -name "build.gradle" -path "*flutter_inappwebview*" -exec sed -i 's/proguard-android.txt/proguard-android-optimize.txt/g' {} +
       - run: flutter build apk --release --no-shrink
       - uses: softprops/action-gh-release@v2
         with:
