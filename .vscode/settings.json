@@ -1,3 +1,7 @@
 {
+<<<<<<< HEAD
     "cmake.sourceDirectory": "C:/Users/tumag/Desktop/projects/android apps/e-flow-browser/nexora/windows"
+=======
+    "cmake.sourceDirectory": "/workspaces/nexora/linux"
+>>>>>>> b35f4bad32b60f128254ff5813c1b10b5de13507
 }
